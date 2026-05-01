@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI in VDC – Shreya Sanjeev Yadav</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Source+Sans+3:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #f5ede4; padding: 40px 24px; font-family: 'Source Sans 3', sans-serif; }
+  h1 { font-family: 'Lora', serif; font-size: 36px; font-weight: 600; color: #2e1f14; margin-bottom: 8px; }
+  .subtitle { font-size: 16px; color: #8a6a50; margin-bottom: 32px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 1100px; margin: 0 auto; }
+  .card { background: #fdf6f0; border: 1px solid #e2cbb8; border-radius: 10px; overflow: hidden; }
+  .card-top { background: #fce8d8; padding: 22px 24px 18px; border-bottom: 1px solid #e2cbb8; }
+  .card-icon { font-size: 28px; margin-bottom: 10px; }
+  .card-tag { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #b07a5a; margin-bottom: 6px; }
+  .card-title { font-family: 'Lora', serif; font-size: 20px; font-weight: 600; color: #2e1f14; line-height: 1.3; }
+  .card-body { padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+  .section { display: flex; flex-direction: column; gap: 7px; }
+  .slabel { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 500; }
+  .slabel.p { color: #c07060; }
+  .slabel.b { color: #6a9060; }
+  .slabel.i { color: #4a8878; }
+  ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  ul li { font-size: 16px; color: #4a3020; line-height: 1.55; padding-left: 18px; position: relative; }
+  .prob ul li::before { content: '—'; position: absolute; left: 0; color: #c09070; font-size: 14px; }
+  .built ul li::before { content: '·'; position: absolute; left: 2px; color: #6a9060; font-size: 20px; top: -3px; }
+  .impact ul li::before { content: '✓'; position: absolute; left: 0; color: #4a8878; font-size: 13px; top: 1px; }
+  .divider { height: 1px; background: #e2cbb8; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 11px; border-radius: 20px; background: #fce8d8; border: 1px solid #dfc0a8; color: #9a6040; }
+  @media (max-width: 768px) {
+    .grid { grid-template-columns: 1fr; }
+    h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<div style="max-width:1100px;margin:0 auto">
+  <h1>AI in VDC</h1>
+  <p class="subtitle">Concept applications of AI to real problems in Virtual Design & Construction</p>
+
+  <div class="grid">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🏗️</div>
+        <div class="card-tag">Digital Twin · AI</div>
+        <div class="card-title">Real-Time Model Deviation via Site Scan</div>
+      </div>
+      <div class="card-body">
+        <div class="section prob">
+          <div class="slabel p">Problem</div>
+          <ul>
+            <li>As-built conditions diverge silently from the design model during construction</li>
+            <li>Deviations found at closeout — too late and too costly to fix</li>
+          </ul>
+        </div>
+        <div class="divider"></div>
+        <div class="section built">
+          <div class="slabel b">Built</div>
+          <ul>
+            <li>Weekly drone scan → point cloud compared against Revit model automatically</li>
+            <li>AI flags geometric deviations above tolerance by element</li>
+          </ul>
+        </div>
+        <div class="divider"></div>
+        <div class="section impact">
+          <div class="slabel i">Impact</div>
+          <ul>
+            <li>Deviations caught weekly, not at closeout</li>
+            <li>As-built model always current — zero manual updates</li>
+          </ul>
+        </div>
+        <div class="tags">
+          <span class="tag">Revit API</span>
+          <span class="tag">Point Cloud</span>
+          <span class="tag">AI Vision</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">📸</div>
+        <div class="card-tag">Field Documentation · AI</div>
+        <div class="card-title">Photo → Formatted RFI in 11 Seconds</div>
+      </div>
+      <div class="card-body">
+        <div class="section prob">
+          <div class="slabel p">Problem</div>
+          <ul>
+            <li>Superintendents too busy to write RFIs — filed late or not at all</li>
+            <li>Missing spec references mean RFIs go back and forth for weeks</li>
+          </ul>
+        </div>
+        <div class="divider"></div>
+        <div class="section built">
+          <div class="slabel b">Built</div>
+          <ul>
+            <li>Field photo + voice note → AI reads image, pulls spec section, drafts RFI</li>
+            <li>Submitted to Procore with discipline tag assigned automatically</li>
+          </ul>
+        </div>
+        <div class="divider"></div>
+        <div class="section impact">
+          <div class="slabel i">Impact</div>
+          <ul>
+            <li>RFI time cut from 45 min → 11 seconds</li>
+            <li>Spec citations included — no back-and-forth</li>
+          </ul>
+        </div>
+        <div class="tags">
+          <span class="tag">GPT-4 Vision</span>
+          <span class="tag">Procore API</span>
+          <span class="tag">Whisper</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🔍</div>
+        <div class="card-tag">Model QA · AI</div>
+        <div class="card-title">Instant BIM Compliance Check Against BEP</div>
+      </div>
+      <div class="card-body">
+        <div class="section prob">
+          <div class="slabel p">Problem</div>
+          <ul>
+            <li>Subcontractor models arrive with wrong naming, LOD, missing parameters</li>
+            <li>Manual BEP review takes hours and blocks coordination start</li>
+          </ul>
+        </div>
+        <div class="divider"></div>
+        <div class="section built">
+          <div class="slabel b">Built</div>
+          <ul>
+            <li>IFC upload triggers AI audit against BEP rules — naming, LOD, parameters</li>
+            <li>Report generated with element-level flags and suggested fixes</li>
+          </ul>
+        </div>
+        <div class="divider"></div>
+        <div class="section impact">
+          <div class="slabel i">Impact</div>
+          <ul>
+            <li>BEP compliance checked in seconds, not hours</li>
+            <li>Coordination starts with clean models every time</li>
+          </ul>
+        </div>
+        <div class="tags">
+          <span class="tag">IFC / Revit API</span>
+          <span class="tag">BEP Rules</span>
+          <span class="tag">LLM Audit</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
